@@ -1,0 +1,72 @@
+[
+  {
+    "id": "polenta-deploy-milano-2024",
+    "title": "Polenta & Deploy Milano",
+    "location": {
+      "city": "Milano",
+      "region": "Lombardia",
+      "venue": "Impact Hub Milano"
+    },
+    "date": "2024-03-15",
+    "description": "Primo evento del progetto Polenta & Deploy! Una serata dedicata alla community tech milanese con talk su DevOps, automazione e deployment strategies, seguita da networking con cena tipica lombarda.",
+    "attendees": 45,
+    "images": [
+      "/images/eventi/milano-2024-1.jpg",
+      "/images/eventi/milano-2024-2.jpg"
+    ],
+    "highlights": [
+      "Talk su CI/CD con Kubernetes",
+      "Workshop hands-on Docker",
+      "Networking con risotto alla milanese",
+      "Demo live deployment"
+    ],
+    "organizers": ["DevOps Milano", "Cloud Native Italy"]
+  },
+  {
+    "id": "polenta-deploy-bologna-2024",
+    "title": "Polenta & Deploy Bologna",
+    "location": {
+      "city": "Bologna",
+      "region": "Emilia-Romagna",
+      "venue": "BPER Tech Hub"
+    },
+    "date": "2024-05-20",
+    "description": "Secondo appuntamento del tour italiano! Bologna ci accoglie con energia e passione per la tecnologia. Focus su microservizi e architetture moderne.",
+    "attendees": 38,
+    "images": [
+      "/images/eventi/bologna-2024-1.jpg",
+      "/images/eventi/bologna-2024-2.jpg"
+    ],
+    "highlights": [
+      "Microservizi con Spring Boot",
+      "Event-driven architecture",
+      "Cena con tortellini tech",
+      "Networking con startup locali"
+    ],
+    "organizers": ["Bologna Tech", "Java User Group Bologna"]
+  },
+  {
+    "id": "polenta-deploy-napoli-2024",
+    "title": "Polenta & Deploy Napoli",
+    "location": {
+      "city": "Napoli",
+      "region": "Campania",
+      "venue": "Centro Direzionale"
+    },
+    "date": "2024-07-10",
+    "description": "Il calore del sud incontra la tecnologia! Napoli ci ha dimostrato che l'innovazione non conosce confini geografici. Serata indimenticabile!",
+    "attendees": 52,
+    "images": [
+      "/images/eventi/napoli-2024-1.jpg",
+      "/images/eventi/napoli-2024-2.jpg",
+      "/images/eventi/napoli-2024-3.jpg"
+    ],
+    "highlights": [
+      "Serverless architecture",
+      "AWS Lambda in produzione",
+      "Pizza tech meetup",
+      "Demo live con Node.js"
+    ],
+    "organizers": ["Napoli Tech Community", "AWS User Group Napoli"]
+  }
+]

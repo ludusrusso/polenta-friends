@@ -1,0 +1,67 @@
+[
+  {
+    "id": "project-conception",
+    "date": "2024-01-01",
+    "title": "Nascita del progetto",
+    "description": "L'idea di Polenta & Deploy nasce dall'esigenza di creare una community tech italiana che unisca tecnologia e tradizioni culinarie locali. Un modo unico di fare networking!",
+    "type": "milestone"
+  },
+  {
+    "id": "brand-development",
+    "date": "2024-02-01",
+    "title": "Sviluppo del brand",
+    "description": "Creazione dell'identità visiva e del concept. Il nome 'Polenta & Deploy' rappresenta la fusione tra tradizione italiana e innovazione tecnologica.",
+    "type": "milestone"
+  },
+  {
+    "id": "first-event-milano",
+    "date": "2024-03-15",
+    "title": "Primo evento a Milano",
+    "description": "Debutto ufficiale del progetto con il primo evento a Milano. Grande successo e feedback positivo dalla community.",
+    "type": "event",
+    "location": "Milano, Lombardia",
+    "eventId": "polenta-deploy-milano-2024",
+    "images": ["/images/timeline/milano-launch.jpg"]
+  },
+  {
+    "id": "expansion-planning",
+    "date": "2024-04-01",
+    "title": "Pianificazione espansione",
+    "description": "Dopo il successo di Milano, iniziamo a pianificare l'espansione in altre regioni italiane, identificando le prime città target.",
+    "type": "milestone"
+  },
+  {
+    "id": "second-event-bologna",
+    "date": "2024-05-20",
+    "title": "Secondo evento a Bologna",
+    "description": "Espansione in Emilia-Romagna con l'evento di Bologna. La community locale accoglie con entusiasmo il progetto.",
+    "type": "event",
+    "location": "Bologna, Emilia-Romagna",
+    "eventId": "polenta-deploy-bologna-2024",
+    "images": ["/images/timeline/bologna-expansion.jpg"]
+  },
+  {
+    "id": "community-growth",
+    "date": "2024-06-01",
+    "title": "Crescita della community",
+    "description": "La community online raggiunge i primi 500 membri. Crescita organica attraverso il passaparola e i social media.",
+    "type": "milestone"
+  },
+  {
+    "id": "south-expansion",
+    "date": "2024-07-10",
+    "title": "Espansione al Sud",
+    "description": "Primo evento nel Sud Italia a Napoli. Dimostrazione che il progetto ha appeal nazionale e può unire tutto il paese.",
+    "type": "event",
+    "location": "Napoli, Campania",
+    "eventId": "polenta-deploy-napoli-2024",
+    "images": ["/images/timeline/napoli-south.jpg"]
+  },
+  {
+    "id": "website-launch",
+    "date": "2024-09-13",
+    "title": "Lancio del sito showcase",
+    "description": "Creazione del sito web ufficiale per documentare il percorso del progetto e mostrare tutti gli eventi realizzati.",
+    "type": "milestone"
+  }
+]
