@@ -1,28 +1,28 @@
 import { Hero } from "@/components/layout/hero";
 import { EventGallery } from "@/components/events/event-gallery";
 import { RegionStats } from "@/components/events/region-stats";
-import { getRecentEvents, getRegions, getProjectStats } from "@/lib/data";
+import { getEvents, getRegions, getProjectStats } from "@/lib/data";
 
 export default function Home() {
-  const recentEvents = getRecentEvents(3);
+  const allEvents = getEvents();
   const regions = getRegions();
   const stats = getProjectStats();
 
   return (
     <div>
       <Hero
-        title="Polenta & Deploy"
-        subtitle="Dove la tecnologia incontra la tradizione italiana"
-        description="Un viaggio attraverso l'Italia per creare community tech locali, unendo innovazione digitale e sapori tradizionali in eventi unici e memorabili."
+        title="Polenta & Friends"
+        subtitle="Food-themed tech conferences across Italy"
+        description="Una rete di conferenze tecnologiche che celebra la diversità culinaria italiana. Dove ogni regione racconta la sua storia attraverso sapori unici e innovazione digitale."
       />
 
       <div className="container space-y-16 py-16">
-        {/* Recent Events */}
+        {/* Event Gallery */}
         <EventGallery
-          events={recentEvents}
-          title="Ultimi Eventi"
-          description="Scopri gli eventi più recenti del nostro tour attraverso l'Italia"
-          showDetails={false}
+          events={allEvents}
+          title="La Nostra Rete"
+          description="Tre eventi regionali che uniscono tradizione gastronomica e passione per la tecnologia"
+          showDetails={true}
         />
 
         {/* Statistics */}

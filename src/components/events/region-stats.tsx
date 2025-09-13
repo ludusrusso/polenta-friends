@@ -1,5 +1,6 @@
 import { Region, ProjectStats } from '@/lib/types';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { ItalyMap } from '@/components/map/italy-map';
 
 interface RegionStatsProps {
   regions: Region[];
@@ -8,13 +9,8 @@ interface RegionStatsProps {
 
 export function RegionStats({ regions, stats }: RegionStatsProps) {
   const visitedRegions = regions.filter(region => region.visited);
-  const unvisitedRegions = regions.filter(region => !region.visited);
-
-  const getRegionWithMostEvents = () => {
-    return visitedRegions.reduce((max, region) =>
-      region.events.length > max.events.length ? region : max
-    , visitedRegions[0]);
-  };
+  const plannedRegions = regions.filter(region => !region.visited && region.events.length > 0);
+  const unvisitedRegions = regions.filter(region => !region.visited && region.events.length === 0);
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
@@ -23,8 +19,6 @@ export function RegionStats({ regions, stats }: RegionStatsProps) {
       month: 'long',
     });
   };
-
-  const mostActiveRegion = visitedRegions.length > 0 ? getRegionWithMostEvents() : null;
 
   return (
     <div className="space-y-6">
@@ -51,7 +45,7 @@ export function RegionStats({ regions, stats }: RegionStatsProps) {
           <CardContent>
             <div className="text-2xl font-bold">{stats.totalEvents}</div>
             <p className="text-xs text-muted-foreground">
-              {stats.yearsActive} {stats.yearsActive === 1 ? 'anno' : 'anni'} di attività
+              {stats.plannedEvents && `+${stats.plannedEvents} in programma`}
             </p>
           </CardContent>
         </Card>
@@ -64,110 +58,122 @@ export function RegionStats({ regions, stats }: RegionStatsProps) {
           <CardContent>
             <div className="text-2xl font-bold">{stats.totalAttendees}</div>
             <p className="text-xs text-muted-foreground">
-              ~{Math.round(stats.totalAttendees / stats.totalEvents)} per evento
+              {stats.expectedAttendees && `+${stats.expectedAttendees} previsti`}
             </p>
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">Copertura</CardTitle>
-            <span className="text-2xl">📊</span>
+            <CardTitle className="text-sm font-medium">Prossimo Evento</CardTitle>
+            <span className="text-2xl">🗓</span>
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">
-              {Math.round((stats.regionsVisited / regions.length) * 100)}%
-            </div>
+            <div className="text-lg font-bold">Maggio 2025</div>
             <p className="text-xs text-muted-foreground">
-              d&apos;Italia raggiunta
+              Monte Isola, Lombardia
             </p>
           </CardContent>
         </Card>
       </div>
 
-      {/* Regions Details */}
-      <div className="grid gap-6 md:grid-cols-2">
-        {/* Visited Regions */}
-        <Card>
-          <CardHeader>
-            <CardTitle>Regioni Visitate</CardTitle>
-            <CardDescription>
-              Dove siamo già stati con successo
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-4">
-              {visitedRegions.map((region) => (
-                <div key={region.id} className="flex items-center justify-between border-b pb-2">
-                  <div>
-                    <p className="font-medium">{region.name}</p>
-                    <p className="text-sm text-muted-foreground">
-                      {region.events.length} evento{region.events.length !== 1 ? 'i' : ''}
-                      {region.visitedDate && ` • ${formatDate(region.visitedDate)}`}
-                    </p>
-                  </div>
-                  <span className="text-green-600">✓</span>
-                </div>
-              ))}
+      {/* Interactive Italy Map */}
+      <Card>
+        <CardHeader>
+          <CardTitle>La Nostra Italia</CardTitle>
+          <CardDescription>
+            Esplora le regioni della rete Polenta & Friends
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <div className="grid gap-8 lg:grid-cols-2">
+            {/* Map */}
+            <div className="flex items-center justify-center">
+              <ItalyMap regions={regions} className="w-full max-w-sm" />
             </div>
-          </CardContent>
-        </Card>
 
-        {/* Next Targets */}
-        <Card>
-          <CardHeader>
-            <CardTitle>Prossimi Obiettivi</CardTitle>
-            <CardDescription>
-              Regioni nel nostro radar
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-4">
-              {unvisitedRegions.slice(0, 5).map((region) => (
-                <div key={region.id} className="flex items-center justify-between border-b pb-2">
-                  <div>
-                    <p className="font-medium">{region.name}</p>
-                    {region.description && (
-                      <p className="text-sm text-muted-foreground">
-                        {region.description}
-                      </p>
-                    )}
+            {/* Legend and Details */}
+            <div className="space-y-6">
+              {/* Legend */}
+              <div className="space-y-3">
+                <h4 className="font-semibold text-foreground">Legenda</h4>
+                <div className="space-y-2">
+                  <div className="flex items-center gap-3">
+                    <div className="w-4 h-4 rounded-full" style={{backgroundColor: "hsl(200 85% 45%)"}}></div>
+                    <span className="text-sm text-muted-foreground">Seaside Tuscany - Cacciucco & Deploy</span>
                   </div>
-                  <span className="text-muted-foreground">⏳</span>
+                  <div className="flex items-center gap-3">
+                    <div className="w-4 h-4 rounded-full" style={{backgroundColor: "hsl(158 74% 40%)"}}></div>
+                    <span className="text-sm text-muted-foreground">Lakes of Lombardy - Polenta, Sardine & Deploy</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <div className="w-4 h-4 rounded-full" style={{backgroundColor: "hsl(43 91% 51%)"}}></div>
+                    <span className="text-sm text-muted-foreground">Puglia Countryside - Ciceri & Deploy</span>
+                  </div>
+                  <div className="flex items-center gap-3">
+                    <div className="w-4 h-4 bg-gray-300 rounded-full"></div>
+                    <span className="text-sm text-muted-foreground">Future destinations</span>
+                  </div>
                 </div>
-              ))}
-              {unvisitedRegions.length > 5 && (
-                <p className="text-sm text-muted-foreground text-center pt-2">
-                  ...e altre {unvisitedRegions.length - 5} regioni
-                </p>
-              )}
-            </div>
-          </CardContent>
-        </Card>
-      </div>
+              </div>
 
-      {/* Most Active Region Highlight */}
-      {mostActiveRegion && (
+              {/* Events Overview */}
+              <div className="space-y-4">
+                <h4 className="font-semibold text-foreground">La Nostra Rete</h4>
+                {visitedRegions.map((region) => (
+                  <div key={region.id} className="border border-border rounded-lg p-3">
+                    <div className="flex items-center justify-between">
+                      <div>
+                        <p className="font-medium text-green-600">{region.name} ✓</p>
+                        <p className="text-sm text-muted-foreground">{region.theme}</p>
+                        {region.visitedDate && (
+                          <p className="text-xs text-muted-foreground">
+                            {formatDate(region.visitedDate)}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+                {plannedRegions.map((region) => (
+                  <div key={region.id} className="border border-border rounded-lg p-3 border-dashed">
+                    <div className="flex items-center justify-between">
+                      <div>
+                        <p className="font-medium text-blue-600">{region.name} 🕘</p>
+                        <p className="text-sm text-muted-foreground">{region.theme}</p>
+                        {region.plannedDate && (
+                          <p className="text-xs text-blue-600">
+                            {formatDate(region.plannedDate)}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Network Description */}
+      {stats.networkDescription && (
         <Card>
           <CardHeader>
-            <CardTitle>Regione Più Attiva</CardTitle>
-            <CardDescription>
-              La regione con più eventi organizzati
-            </CardDescription>
+            <CardTitle>Il Network Polenta & Friends</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="flex items-center space-x-4">
-              <div className="text-4xl">🏆</div>
-              <div>
-                <h3 className="text-xl font-bold">{mostActiveRegion.name}</h3>
-                <p className="text-muted-foreground">
-                  {mostActiveRegion.events.length} evento{mostActiveRegion.events.length !== 1 ? 'i' : ''} organizzato{mostActiveRegion.events.length !== 1 ? 'i' : ''}
-                </p>
-                {mostActiveRegion.description && (
-                  <p className="text-sm text-muted-foreground mt-2">
-                    {mostActiveRegion.description}
-                  </p>
-                )}
+            <p className="text-muted-foreground leading-relaxed">
+              {stats.networkDescription}
+            </p>
+            <div className="mt-4 flex items-center gap-6 text-sm">
+              <div className="flex items-center gap-2">
+                <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                <span>1 evento completato</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="w-2 h-2 bg-blue-500 rounded-full"></span>
+                <span>2 eventi in programma</span>
               </div>
             </div>
           </CardContent>

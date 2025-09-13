@@ -1,7 +1,5 @@
-import tailwindcssAnimate from "tailwindcss-animate";
-
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   darkMode: ["class"],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -17,6 +15,12 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        'inter': ['var(--font-inter)', 'sans-serif'],
+        'playfair': ['var(--font-playfair)', 'serif'],
+        'display': ['var(--font-playfair)', 'serif'],
+        'body': ['var(--font-inter)', 'sans-serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -51,6 +55,10 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Italian-inspired custom colors
+        'blu-mediterraneo': 'hsl(var(--blu-mediterraneo))',
+        'arancio-calabrese': 'hsl(var(--arancio-calabrese))',
+        'viola-melanzana': 'hsl(var(--viola-melanzana))',
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -73,5 +81,5 @@ export default {
       },
     },
   },
-  plugins: [tailwindcssAnimate],
+  plugins: [require("tailwindcss-animate")],
 };

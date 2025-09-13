@@ -1,72 +1,101 @@
 [
   {
-    "id": "polenta-deploy-milano-2024",
-    "title": "Polenta & Deploy Milano",
+    "id": "cacciucco-deploy-2024",
+    "title": "Cacciucco & Deploy",
+    "status": "past",
     "location": {
-      "city": "Milano",
+      "city": "Livorno",
+      "region": "Toscana",
+      "venue": "Poggio all'Agnello, Piombino",
+      "coordinates": {
+        "lat": 42.9345,
+        "lng": 10.5266
+      }
+    },
+    "date": "2024-06-06",
+    "endDate": "2024-06-08",
+    "description": "Il primo spin-off labronico di Polenta & Deploy! Un Open Space stile SoCraTes immerso nella bellezza della costa toscana, dove tecnologia e tradizione si incontrano sul mare di Livorno.",
+    "theme": "Tuscan Fish Stew",
+    "themeDescription": "Come il cacciucco unisce diversi pesci del mar Tirreno in un'unica deliziosa preparazione, così questo evento unisce diverse competenze tech in un'esperienza unica.",
+    "attendees": 42,
+    "images": [
+      "/images/eventi/cacciucco-hero.jpg",
+      "/images/eventi/cacciucco-talks.jpg",
+      "/images/eventi/cacciucco-networking.jpg"
+    ],
+    "highlights": [
+      "Open Space discussions su software e tecnologia",
+      "Vista panoramica sul mar Tirreno",
+      "Cucina toscana autentica",
+      "Networking informale in riva al mare",
+      "Format non-conferenza stile SoCraTes"
+    ],
+    "organizers": ["Matteo Baglini", "Ephraim Pepe", "Cristiano Giardi", "Arialdo Martini"]
+  },
+  {
+    "id": "polenta-sardine-deploy-2025",
+    "title": "Polenta, Sardine & Deploy",
+    "status": "upcoming",
+    "location": {
+      "city": "Monte Isola",
       "region": "Lombardia",
-      "venue": "Impact Hub Milano"
+      "venue": "Residence La Perla",
+      "coordinates": {
+        "lat": 45.7019,
+        "lng": 10.0767
+      }
     },
-    "date": "2024-03-15",
-    "description": "Primo evento del progetto Polenta & Deploy! Una serata dedicata alla community tech milanese con talk su DevOps, automazione e deployment strategies, seguita da networking con cena tipica lombarda.",
-    "attendees": 45,
+    "date": "2025-05-22",
+    "endDate": "2025-05-24",
+    "description": "Un'esperienza unica sull'isola lacustre più grande d'Europa! Un Open Space che celebra la tradizione culinaria lombarda con la passione per la tecnologia, circondati dalle acque cristalline del Lago d'Iseo.",
+    "theme": "Northern Italian Polenta",
+    "themeDescription": "Come la polenta è un piatto umile che nutre e riscalda, così la tecnologia dovrebbe essere accessibile e condivisa. Le sardine del lago rappresentano la ricchezza della biodiversità locale.",
+    "expectedAttendees": 50,
     "images": [
-      "/images/eventi/milano-2024-1.jpg",
-      "/images/eventi/milano-2024-2.jpg"
+      "/images/eventi/monte-isola-hero.jpg",
+      "/images/eventi/monte-isola-lake.jpg",
+      "/images/eventi/monte-isola-residence.jpg"
     ],
     "highlights": [
-      "Talk su CI/CD con Kubernetes",
-      "Workshop hands-on Docker",
-      "Networking con risotto alla milanese",
-      "Demo live deployment"
+      "Open Space su un'isola lacustre",
+      "Panorami mozzafiato sul Lago d'Iseo",
+      "Specialità lombarde e pesce di lago",
+      "Accesso via battello dall'isola",
+      "Atmosfera intima e raccolta"
     ],
-    "organizers": ["DevOps Milano", "Cloud Native Italy"]
+    "organizers": ["Omar Milini", "Ferdinando Santacroce", "Alessandro Giardina"]
   },
   {
-    "id": "polenta-deploy-bologna-2024",
-    "title": "Polenta & Deploy Bologna",
+    "id": "ciceri-deploy-2025",
+    "title": "Ciceri & Deploy",
+    "status": "upcoming",
     "location": {
-      "city": "Bologna",
-      "region": "Emilia-Romagna",
-      "venue": "BPER Tech Hub"
+      "city": "Torre San Giovanni",
+      "region": "Puglia",
+      "venue": "Victor Village",
+      "coordinates": {
+        "lat": 40.1087,
+        "lng": 17.9579
+      }
     },
-    "date": "2024-05-20",
-    "description": "Secondo appuntamento del tour italiano! Bologna ci accoglie con energia e passione per la tecnologia. Focus su microservizi e architetture moderne.",
-    "attendees": 38,
+    "date": "2025-09-11",
+    "endDate": "2025-09-13",
+    "description": "Il sapore autentico del Sud incontra l'innovazione tecnologica! Un Open Space nel cuore del Salento, dove il mare cristallino fa da cornice a discussioni appassionate su software e cultura digitale.",
+    "theme": "Southern Italian Chickpeas",
+    "themeDescription": "I ciceri (ceci) rappresentano la saggezza antica della cucina povera pugliese, che con semplicità e genuinità crea sapori straordinari. Come il deploy perfetto: semplice, efficace, memorabile.",
+    "expectedAttendees": 60,
     "images": [
-      "/images/eventi/bologna-2024-1.jpg",
-      "/images/eventi/bologna-2024-2.jpg"
+      "/images/eventi/salento-hero.jpg",
+      "/images/eventi/salento-beach.jpg",
+      "/images/eventi/salento-village.jpg"
     ],
     "highlights": [
-      "Microservizi con Spring Boot",
-      "Event-driven architecture",
-      "Cena con tortellini tech",
-      "Networking con startup locali"
+      "Deploy dalla spiaggia salentina",
+      "Mare cristallino e spiagge dorate",
+      "Cucina pugliese tradizionale",
+      "Atmosfera rilassata del Sud Italia",
+      "Joint venture con Farmaceutica Younger"
     ],
-    "organizers": ["Bologna Tech", "Java User Group Bologna"]
-  },
-  {
-    "id": "polenta-deploy-napoli-2024",
-    "title": "Polenta & Deploy Napoli",
-    "location": {
-      "city": "Napoli",
-      "region": "Campania",
-      "venue": "Centro Direzionale"
-    },
-    "date": "2024-07-10",
-    "description": "Il calore del sud incontra la tecnologia! Napoli ci ha dimostrato che l'innovazione non conosce confini geografici. Serata indimenticabile!",
-    "attendees": 52,
-    "images": [
-      "/images/eventi/napoli-2024-1.jpg",
-      "/images/eventi/napoli-2024-2.jpg",
-      "/images/eventi/napoli-2024-3.jpg"
-    ],
-    "highlights": [
-      "Serverless architecture",
-      "AWS Lambda in produzione",
-      "Pizza tech meetup",
-      "Demo live con Node.js"
-    ],
-    "organizers": ["Napoli Tech Community", "AWS User Group Napoli"]
+    "organizers": ["Ludovico Russo"]
   }
 ]
