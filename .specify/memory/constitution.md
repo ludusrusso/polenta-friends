@@ -1,50 +1,101 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Application Constitution
 
-## Core Principles
+## Project Overview
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+This is a Next.js frontend application using pnpm as the package manager, focused on SEO optimization and modern UI components with shadcn/ui.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Project Domain - Polenta & Deploy
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+**Polenta & Deploy** is a conference project focused on food-themed tech events organized by developers across Italy. This is a showcase website that presents the project and its various spin-offs without revealing registration details (which must remain secret).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Project Goals
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+- Create a showcase website that tells the story of the Polenta & Deploy project
+- Display what has been accomplished so far
+- Feature an interactive map of Italy showing visited regions
+- Present various spin-off events and conferences
+- Keep registration information confidential and hidden
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Content Strategy
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- **Storytelling**: Focus on the journey and community aspect
+- **Visual Impact**: Interactive Italy map as centerpiece
+- **Event Showcase**: Display past events and regional coverage
+- **Community**: Highlight the network of organizers across Italy
+- **Secrecy**: No registration forms or "how to join" information
+- **No SEO**, no **Indexing**: No SEO is required for this project, the website is only a showcase.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Key Features Required
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- Interactive Italy map showing visited regions
+- Event gallery/showcase
+- Project timeline or history
+- Regional coverage visualization
+- Mobile-responsive design for food/travel content
+- Strong visual storytelling
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## Package Management
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+- **Package Manager**: pnpm
+- **Installation**: `pnpm install`
+- **Adding Dependencies**: `pnpm add <package>`
+- **Development Dependencies**: `pnpm add -D <package>`
+- **Scripts**: Use `pnpm run <script>` or `pnpm <script>`
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## Framework & Architecture
+
+- **Framework**: Next.js (App Router recommended)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS (required for shadcn/ui)
+- **UI Components**: shadcn/ui
+
+## Code Style & Conventions
+
+- **Components**: Named exports only, no default exports
+- **File Naming**: kebab-case for all files
+- **Component Structure**: Functional components with TypeScript
+- **Import Order**: External libraries → Internal components → Relative imports
+
+## SEO Configuration
+
+We do not want to be indexed by search engines, so we will not use any SEO configuration.
+
+## shadcn/ui Setup
+
+- **Installation**: Follow official shadcn/ui setup for Next.js
+- **Components**: Install only needed components
+- **Customization**: Use CSS variables for theming
+- **Variants**: Utilize cva (class-variance-authority) for component variants
+- MCP server: use shadcn MCP server to install components.
+
+## Development Standards
+
+- **TypeScript**: Strict mode enabled
+- **Linting**: ESLint configuration
+- **Formatting**: Prettier configuration
+- **Performance**: Optimize images, lazy loading, code splitting
+- **Accessibility**: WCAG 2.1 AA compliance
+
+## Folder Structure
+
+```
+src/
+├── app/                    # App Router pages
+├── components/            # Reusable components
+│   └── ui/               # shadcn/ui components
+├── lib/                  # Utility functions
+├── styles/               # Global styles
+└── types/                # TypeScript type definitions
+```
+
+## Performance Guidelines
+
+- Use Next.js Image component for all images
+- Implement proper caching strategies
+- Minimize bundle size
+- Lazy load non-critical components
+- Optimize fonts with next/font
+
+## Deployment
+
+Static website, no server-side rendering.
