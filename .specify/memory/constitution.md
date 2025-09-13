@@ -76,6 +76,18 @@ We do not want to be indexed by search engines, so we will not use any SEO confi
 - **Performance**: Optimize images, lazy loading, code splitting
 - **Accessibility**: WCAG 2.1 AA compliance
 
+## Testing
+
+NO TESTING REQUIRED
+
+## Observability
+
+NO OBSERVABILITY REQUIRED
+
+## Versioning
+
+NO VERSIONING REQUIRED
+
 ## Folder Structure
 
 ```
