@@ -4,48 +4,89 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    /* Base colors - warm and inviting */
+    --background: 43 100% 98%; /* Crema background */
+    --foreground: 0 0% 15%; /* Rich charcoal */
+
+    /* Card colors - clean with warmth */
+    --card: 0 0% 100%; /* Pure white cards */
+    --card-foreground: 0 0% 15%;
+
+    /* Popover colors */
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --popover-foreground: 0 0% 15%;
+
+    /* Primary - Rosso Passione (bold red) */
+    --primary: 0 84% 50%; /* #DC2626 equivalent */
+    --primary-foreground: 0 0% 98%;
+
+    /* Secondary - Oro Dorato (golden yellow) */
+    --secondary: 43 91% 51%; /* #F59E0B equivalent */
+    --secondary-foreground: 0 0% 15%;
+
+    /* Muted colors - Grigio Pietra */
+    --muted: 220 13% 91%; /* Light stone gray */
+    --muted-foreground: 220 9% 46%; /* Medium stone gray */
+
+    /* Accent - Verde Basilico (basil green) */
+    --accent: 158 74% 40%; /* #059669 equivalent */
+    --accent-foreground: 0 0% 98%;
+
+    /* Destructive colors */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-    --radius: 0.5rem;
+
+    /* UI elements */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 0 84% 50%; /* Primary color ring */
+    --radius: 0.75rem; /* Slightly more rounded */
+
+    /* Custom Polenta & Deploy colors */
+    --blu-mediterraneo: 217 91% 40%; /* #1E40AF */
+    --arancio-calabrese: 20 91% 48%; /* #EA580C */
+    --viola-melanzana: 258 90% 66%; /* #7C3AED */
+    --hero-gradient-from: 0 84% 50%; /* Rosso Passione */
+    --hero-gradient-to: 20 91% 48%; /* Arancio Calabrese */
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    /* Dark theme - sophisticated with warmth */
+    --background: 0 0% 8%; /* Rich charcoal black */
+    --foreground: 43 100% 95%; /* Warm cream text */
+
+    --card: 0 0% 12%; /* Slightly lighter cards */
+    --card-foreground: 43 100% 95%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 43 100% 95%;
+
+    /* Primary - slightly muted but still bold */
+    --primary: 0 75% 55%; /* Softer red for dark mode */
+    --primary-foreground: 43 100% 95%;
+
+    /* Secondary - golden glow in dark */
+    --secondary: 43 85% 45%;
+    --secondary-foreground: 0 0% 8%;
+
+    /* Muted - warm grays */
+    --muted: 0 0% 18%;
+    --muted-foreground: 220 9% 65%;
+
+    /* Accent - vibrant basil green */
+    --accent: 158 65% 45%;
+    --accent-foreground: 43 100% 95%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 43 100% 95%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 0 75% 55%;
+
+    /* Dark theme custom colors */
+    --hero-gradient-from: 0 75% 45%;
+    --hero-gradient-to: 20 85% 40%;
   }
 }
 
@@ -53,7 +94,127 @@
   * {
     @apply border-border;
   }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-inter;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Typography enhancements with Italian elegance */
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-balance font-playfair;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    @apply text-4xl sm:text-6xl md:text-7xl lg:text-8xl;
+    line-height: 0.95;
+  }
+
+  h2 {
+    @apply text-3xl sm:text-4xl md:text-5xl;
+    line-height: 1.1;
+  }
+
+  h3 {
+    @apply text-2xl sm:text-3xl;
+  }
+
+  /* Improved text rendering */
+  p {
+    @apply text-pretty;
+    line-height: 1.7;
+  }
+
+  /* Custom font utilities */
+  .font-display {
+    font-family: var(--font-playfair);
+  }
+
+  .font-body {
+    font-family: var(--font-inter);
+  }
+}
+
+@layer components {
+  /* Hero gradient background */
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--hero-gradient-from)) 0%,
+      hsl(var(--hero-gradient-to)) 100%
+    );
+  }
+
+  /* Italian flag accent border */
+  .italia-border {
+    border-left: 4px solid;
+    border-image: linear-gradient(
+      to bottom,
+      #059669 0%,
+      #059669 33%,
+      #ffffff 33%,
+      #ffffff 66%,
+      #dc2626 66%,
+      #dc2626 100%
+    ) 1;
+  }
+
+  /* Custom button variants */
+  .btn-cazzone {
+    @apply bg-gradient-to-r from-primary to-secondary text-primary-foreground font-semibold;
+    @apply hover:from-primary/90 hover:to-secondary/90 transition-all duration-300;
+    @apply shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+  }
+
+  /* Card with subtle elevation and warmth */
+  .card-polenta {
+    @apply bg-card border border-border rounded-lg shadow-sm;
+    @apply hover:shadow-md transition-all duration-300 hover:-translate-y-1;
+    background: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--card)) 100%);
+  }
+
+  /* Navigation with Italian flair */
+  .nav-polenta {
+    @apply backdrop-blur-md bg-background/80 border-b border-border;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  /* Text with Italian warmth */
+  .text-warm {
+    color: hsl(var(--foreground));
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+  }
+
+  /* Accent elements */
+  .accent-mediterraneo {
+    color: hsl(var(--blu-mediterraneo));
+  }
+
+  .accent-calabrese {
+    color: hsl(var(--arancio-calabrese));
+  }
+
+  .accent-melanzana {
+    color: hsl(var(--viola-melanzana));
+  }
+
+  /* Interactive elements with personality */
+  .hover-crescendo {
+    @apply transition-all duration-300 ease-out;
+    @apply hover:scale-105 hover:shadow-lg;
+  }
+
+  /* Badge styles for regions/events */
+  .badge-regione {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-medium;
+    @apply bg-accent/10 text-accent border border-accent/20;
+  }
+
+  .badge-evento {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-medium;
+    @apply bg-secondary/10 text-secondary-foreground border border-secondary/20;
   }
 }

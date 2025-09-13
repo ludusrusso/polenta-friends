@@ -1,30 +1,36 @@
 [
   {
+    "id": "toscana",
+    "name": "Toscana",
+    "visited": true,
+    "events": ["cacciucco-deploy-2024"],
+    "coordinates": { "lat": 42.9345, "lng": 10.5266 },
+    "visitedDate": "2024-06-06",
+    "description": "La costa toscana ci ha accolto con il suo fascino autentico. Livorno e Piombino hanno offerto una cornice perfetta per il nostro primo spin-off labronico.",
+    "theme": "Seaside Tuscany",
+    "specialties": ["Cacciucco livornese", "Pesce fresco del Tirreno", "Vini toscani"]
+  },
+  {
     "id": "lombardia",
     "name": "Lombardia",
-    "visited": true,
-    "events": ["polenta-deploy-milano-2024"],
-    "coordinates": { "lat": 45.4642, "lng": 9.1900 },
-    "visitedDate": "2024-03-15",
-    "description": "Prima regione visitata dal progetto. Milano ci ha accolto con grande entusiasmo e una community tech molto attiva."
+    "visited": false,
+    "events": ["polenta-sardine-deploy-2025"],
+    "coordinates": { "lat": 45.7019, "lng": 10.0767 },
+    "plannedDate": "2025-05-22",
+    "description": "Il Lago d'Iseo e Monte Isola rappresentano la perfezione della natura lombarda. Un'isola lacustre che unisce tradizione e innovazione.",
+    "theme": "Lakes of Lombardy",
+    "specialties": ["Polenta tradizionale", "Sardine di lago", "Formaggi lombardi"]
   },
   {
-    "id": "emilia-romagna",
-    "name": "Emilia-Romagna",
-    "visited": true,
-    "events": ["polenta-deploy-bologna-2024"],
-    "coordinates": { "lat": 44.4949, "lng": 11.3426 },
-    "visitedDate": "2024-05-20",
-    "description": "Bologna si è dimostrata una città accogliente e ricca di talenti tech. L'università e le startup locali creano un ecosistema vivace."
-  },
-  {
-    "id": "campania",
-    "name": "Campania",
-    "visited": true,
-    "events": ["polenta-deploy-napoli-2024"],
-    "coordinates": { "lat": 40.8518, "lng": 14.2681 },
-    "visitedDate": "2024-07-10",
-    "description": "Napoli ci ha sorpreso per la qualità della sua community tech e l'energia contagiosa. Un hub tecnologico in forte crescita."
+    "id": "puglia",
+    "name": "Puglia",
+    "visited": false,
+    "events": ["ciceri-deploy-2025"],
+    "coordinates": { "lat": 40.1087, "lng": 17.9579 },
+    "plannedDate": "2025-09-11",
+    "description": "Il Salento ci aspetta con il suo mare cristallino e la sua cultura unica. Torre San Giovanni sarà la porta d'ingresso al Sud Italia.",
+    "theme": "Puglia Countryside",
+    "specialties": ["Ciceri e tria", "Pesce fresco dell'Adriatico", "Olio extravergine"]
   },
   {
     "id": "piemonte",
@@ -32,7 +38,8 @@
     "visited": false,
     "events": [],
     "coordinates": { "lat": 45.0703, "lng": 7.6869 },
-    "description": "Torino è nel nostro radar! La capitale dell'auto e dell'innovazione italiana."
+    "description": "Torino è nel nostro radar! La capitale dell'auto e dell'innovazione italiana.",
+    "theme": "Alpine Tradition"
   },
   {
     "id": "veneto",
@@ -40,7 +47,8 @@
     "visited": false,
     "events": [],
     "coordinates": { "lat": 45.4408, "lng": 12.3155 },
-    "description": "Venezia e il Veneto rappresentano una sfida affascinante per il nostro tour."
+    "description": "Venezia e il Veneto rappresentano una sfida affascinante per il nostro tour.",
+    "theme": "Venetian Lagoon"
   },
   {
     "id": "lazio",
@@ -48,15 +56,17 @@
     "visited": false,
     "events": [],
     "coordinates": { "lat": 41.9028, "lng": 12.4964 },
-    "description": "Roma, la capitale, è una tappa fondamentale che stiamo pianificando."
+    "description": "Roma, la capitale, è una tappa fondamentale che stiamo pianificando.",
+    "theme": "Eternal City"
   },
   {
-    "id": "toscana",
-    "name": "Toscana",
+    "id": "emilia-romagna",
+    "name": "Emilia-Romagna",
     "visited": false,
     "events": [],
-    "coordinates": { "lat": 43.7696, "lng": 11.2558 },
-    "description": "Firenze e la Toscana offrono un mix perfetto di arte e tecnologia."
+    "coordinates": { "lat": 44.4949, "lng": 11.3426 },
+    "description": "La Food Valley italiana ci attende con le sue eccellenze gastronomiche e tecnologiche.",
+    "theme": "Food Valley"
   },
   {
     "id": "sicilia",
@@ -64,15 +74,17 @@
     "visited": false,
     "events": [],
     "coordinates": { "lat": 37.5079, "lng": 15.0830 },
-    "description": "La Sicilia rappresenta la nostra ambizione di raggiungere tutta Italia."
+    "description": "La Sicilia rappresenta la nostra ambizione di raggiungere tutta Italia.",
+    "theme": "Mediterranean Island"
   },
   {
-    "id": "puglia",
-    "name": "Puglia",
+    "id": "campania",
+    "name": "Campania",
     "visited": false,
     "events": [],
-    "coordinates": { "lat": 41.1171, "lng": 16.8719 },
-    "description": "Bari e la Puglia sono regioni in forte crescita tecnologica."
+    "coordinates": { "lat": 40.8518, "lng": 14.2681 },
+    "description": "Napoli e la Campania ci aspettano con la loro energia vulcanica e tradizione culinaria.",
+    "theme": "Volcanic South"
   },
   {
     "id": "liguria",
@@ -80,6 +92,7 @@
     "visited": false,
     "events": [],
     "coordinates": { "lat": 44.4056, "lng": 8.9463 },
-    "description": "Genova, città di mare e innovazione, è una meta desiderata."
+    "description": "Genova, città di mare e innovazione, è una meta desiderata.",
+    "theme": "Riviera Heritage"
   }
 ]

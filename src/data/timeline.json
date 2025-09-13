@@ -1,67 +1,72 @@
 [
   {
-    "id": "project-conception",
-    "date": "2024-01-01",
-    "title": "Nascita del progetto",
-    "description": "L'idea di Polenta & Deploy nasce dall'esigenza di creare una community tech italiana che unisca tecnologia e tradizioni culinarie locali. Un modo unico di fare networking!",
+    "id": "polenta-friends-conception",
+    "date": "2023-12-01",
+    "title": "Nascita del network Polenta & Friends",
+    "description": "L'idea di creare una rete di conferenze tech a tema gastronomico nasce dalla passione per la tecnologia e le tradizioni culinarie regionali italiane.",
     "type": "milestone"
   },
   {
-    "id": "brand-development",
-    "date": "2024-02-01",
-    "title": "Sviluppo del brand",
-    "description": "Creazione dell'identità visiva e del concept. Il nome 'Polenta & Deploy' rappresenta la fusione tra tradizione italiana e innovazione tecnologica.",
+    "id": "cacciucco-planning",
+    "date": "2024-03-01",
+    "title": "Pianificazione Cacciucco & Deploy",
+    "description": "Inizia la pianificazione del primo evento del network: Cacciucco & Deploy in Toscana, uno spin-off labronico in stile SoCraTes.",
     "type": "milestone"
   },
   {
-    "id": "first-event-milano",
-    "date": "2024-03-15",
-    "title": "Primo evento a Milano",
-    "description": "Debutto ufficiale del progetto con il primo evento a Milano. Grande successo e feedback positivo dalla community.",
+    "id": "cacciucco-deploy-2024",
+    "date": "2024-06-06",
+    "title": "Cacciucco & Deploy - Toscana",
+    "description": "Il primo evento del network si svolge a Piombino (Livorno). Un Open Space di successo che unisce tecnologia e tradizione culinaria toscana con vista sul mar Tirreno.",
     "type": "event",
-    "location": "Milano, Lombardia",
-    "eventId": "polenta-deploy-milano-2024",
-    "images": ["/images/timeline/milano-launch.jpg"]
+    "location": "Livorno, Toscana",
+    "eventId": "cacciucco-deploy-2024",
+    "images": ["/images/timeline/cacciucco-success.jpg"]
   },
   {
-    "id": "expansion-planning",
-    "date": "2024-04-01",
-    "title": "Pianificazione espansione",
-    "description": "Dopo il successo di Milano, iniziamo a pianificare l'espansione in altre regioni italiane, identificando le prime città target.",
+    "id": "network-expansion",
+    "date": "2024-08-01",
+    "title": "Espansione del network",
+    "description": "Dopo il successo di Cacciucco & Deploy, si pianificano nuovi eventi regionali: Polenta, Sardine & Deploy in Lombardia e Ciceri & Deploy in Puglia.",
+    "type": "expansion"
+  },
+  {
+    "id": "polenta-sardine-planning",
+    "date": "2024-10-01",
+    "title": "Pianificazione Monte Isola",
+    "description": "Inizia l'organizzazione di Polenta, Sardine & Deploy su Monte Isola, nel cuore del Lago d'Iseo. Un evento unico su un'isola lacustre.",
     "type": "milestone"
-  },
-  {
-    "id": "second-event-bologna",
-    "date": "2024-05-20",
-    "title": "Secondo evento a Bologna",
-    "description": "Espansione in Emilia-Romagna con l'evento di Bologna. La community locale accoglie con entusiasmo il progetto.",
-    "type": "event",
-    "location": "Bologna, Emilia-Romagna",
-    "eventId": "polenta-deploy-bologna-2024",
-    "images": ["/images/timeline/bologna-expansion.jpg"]
-  },
-  {
-    "id": "community-growth",
-    "date": "2024-06-01",
-    "title": "Crescita della community",
-    "description": "La community online raggiunge i primi 500 membri. Crescita organica attraverso il passaparola e i social media.",
-    "type": "milestone"
-  },
-  {
-    "id": "south-expansion",
-    "date": "2024-07-10",
-    "title": "Espansione al Sud",
-    "description": "Primo evento nel Sud Italia a Napoli. Dimostrazione che il progetto ha appeal nazionale e può unire tutto il paese.",
-    "type": "event",
-    "location": "Napoli, Campania",
-    "eventId": "polenta-deploy-napoli-2024",
-    "images": ["/images/timeline/napoli-south.jpg"]
   },
   {
     "id": "website-launch",
     "date": "2024-09-13",
     "title": "Lancio del sito showcase",
-    "description": "Creazione del sito web ufficiale per documentare il percorso del progetto e mostrare tutti gli eventi realizzati.",
+    "description": "Creazione del sito web ufficiale del network Polenta & Friends per documentare gli eventi e celebrare la diversità gastronomica italiana.",
     "type": "milestone"
+  },
+  {
+    "id": "polenta-sardine-deploy-2025",
+    "date": "2025-05-22",
+    "title": "Polenta, Sardine & Deploy - Lombardia",
+    "description": "Secondo evento del network su Monte Isola, nel Lago d'Iseo. Un'esperienza unica che combina la tradizione lombarda con l'innovazione tecnologica.",
+    "type": "event",
+    "location": "Monte Isola, Lombardia",
+    "eventId": "polenta-sardine-deploy-2025"
+  },
+  {
+    "id": "ciceri-planning",
+    "date": "2025-06-01",
+    "title": "Pianificazione Salento",
+    "description": "Preparazione dell'evento Ciceri & Deploy in Puglia, nel cuore del Salento. Il network si espande al Sud Italia con una location sul mare.",
+    "type": "milestone"
+  },
+  {
+    "id": "ciceri-deploy-2025",
+    "date": "2025-09-11",
+    "title": "Ciceri & Deploy - Puglia",
+    "description": "Terzo evento del network a Torre San Giovanni, nel Salento. Un Open Space che celebra la cucina pugliese e l'innovazione del Sud Italia.",
+    "type": "event",
+    "location": "Torre San Giovanni, Puglia",
+    "eventId": "ciceri-deploy-2025"
   }
 ]

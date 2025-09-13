@@ -1,16 +1,25 @@
-// Core entities for Polenta & Deploy showcase website
+// Core entities for Polenta & Friends network showcase website
 
 export interface Event {
   id: string;
   title: string;
+  status: 'past' | 'upcoming' | 'planned';
   location: {
     city: string;
     region: string;
     venue?: string;
+    coordinates?: {
+      lat: number;
+      lng: number;
+    };
   };
   date: string;
+  endDate?: string;
   description: string;
+  theme: string;
+  themeDescription: string;
   attendees?: number;
+  expectedAttendees?: number;
   images: string[];
   highlights?: string[];
   organizers?: string[];
@@ -26,7 +35,10 @@ export interface Region {
     lng: number;
   };
   visitedDate?: string;
+  plannedDate?: string;
   description?: string;
+  theme?: string;
+  specialties?: string[];
 }
 
 export interface TimelineEntry {
@@ -44,6 +56,10 @@ export interface ProjectStats {
   totalEvents: number;
   regionsVisited: number;
   totalAttendees: number;
+  plannedEvents?: number;
+  expectedAttendees?: number;
   yearsActive: number;
   lastUpdate: string;
+  nextEvent?: string;
+  networkDescription?: string;
 }

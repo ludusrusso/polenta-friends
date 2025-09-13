@@ -1,7 +1,11 @@
 {
   "totalEvents": 3,
-  "regionsVisited": 3,
-  "totalAttendees": 135,
-  "yearsActive": 1,
-  "lastUpdate": "2024-09-13T00:00:00Z"
+  "regionsVisited": 1,
+  "totalAttendees": 42,
+  "plannedEvents": 2,
+  "expectedAttendees": 110,
+  "yearsActive": 2,
+  "lastUpdate": "2024-09-13T00:00:00Z",
+  "nextEvent": "2025-05-22",
+  "networkDescription": "Una rete di conferenze tech a tema gastronomico che celebra la diversità culinaria e tecnologica italiana"
 }
